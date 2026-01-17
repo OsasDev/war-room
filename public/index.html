@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nigerian Banking War Room - Competitive Intelligence Dashboard</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/date-fns@2.30.0/index.min.js"></script>
+</head>
+<body>
+    <header class="war-room-header">
+        <div class="container">
+            <h1>🇳🇬 Nigerian Banking War Room</h1>
+            <p class="subtitle">Real-Time Competitive Intelligence Dashboard</p>
+            <div class="last-updated">
+                Last Updated: <span id="last-updated">Loading...</span>
+            </div>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <div class="container">
+            <button class="nav-btn active" data-filter="all">All Players</button>
+            <button class="nav-btn" data-filter="banks">Banks Only</button>
+            <button class="nav-btn" data-filter="fintechs">Fintechs Only</button>
+            <button class="nav-btn" data-filter="offensive">Offensive Moves</button>
+            <button class="nav-btn" data-filter="defensive">Defensive Moves</button>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- Scoreboard Section -->
+        <section class="scoreboard-section">
+            <h2>Battlefield Scoreboard</h2>
+            <div class="scoreboard-grid">
+                <div class="scoreboard-card">
+                    <h3>Banks</h3>
+                    <div class="stat-large" id="banks-market-share">--</div>
+                    <div class="stat-label">Market Share</div>
+                    <div class="stat-small">Moves (30d): <span id="banks-moves">--</span></div>
+                </div>
+                <div class="scoreboard-card">
+                    <h3>Fintechs</h3>
+                    <div class="stat-large" id="fintechs-market-share">--</div>
+                    <div class="stat-label">Market Share</div>
+                    <div class="stat-small">Moves (30d): <span id="fintechs-moves">--</span></div>
+                </div>
+                <div class="scoreboard-card chart-card">
+                    <canvas id="market-share-chart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- Recent Moves Timeline -->
+        <section class="moves-section">
+            <h2>Recent Strategic Moves</h2>
+            <div class="moves-timeline" id="moves-timeline">
+                <div class="loading">Loading moves...</div>
+            </div>
+        </section>
+
+        <!-- Player Grid -->
+        <section class="players-section">
+            <h2>20-Player Battlefield</h2>
+            <div class="search-box">
+                <input type="text" id="player-search" placeholder="Search players...">
+            </div>
+            <div class="players-grid" id="players-grid">
+                <div class="loading">Loading players...</div>
+            </div>
+        </section>
+
+        <!-- Customer Migration Flow -->
+        <section class="migration-section">
+            <h2>Customer Migration Flow</h2>
+            <div class="migration-container">
+                <canvas id="migration-chart"></canvas>
+            </div>
+        </section>
+
+        <!-- Strategic Patterns -->
+        <section class="patterns-section">
+            <h2>Strategic Patterns Detected</h2>
+            <div class="patterns-grid" id="patterns-grid">
+                <div class="loading">Loading patterns...</div>
+            </div>
+        </section>
+
+        <!-- Response Timers -->
+        <section class="response-section">
+            <h2>Response Timers</h2>
+            <div class="response-list" id="response-list">
+                <div class="loading">Loading response data...</div>
+            </div>
+        </section>
+
+        <!-- Innovation Velocity -->
+        <section class="velocity-section">
+            <h2>Innovation Velocity</h2>
+            <div class="velocity-container">
+                <canvas id="velocity-chart"></canvas>
+            </div>
+        </section>
+    </main>
+
+    <!-- Player Detail Modal -->
+    <div id="player-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modal-body">
+                <div class="loading">Loading player details...</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Download Section -->
+    <section class="download-section">
+        <div class="container">
+            <h2>Export Data</h2>
+            <div class="download-buttons">
+                <button class="btn-download" id="download-pdf">Download PDF Report</button>
+                <button class="btn-download" id="download-csv">Download CSV Data</button>
+                <button class="btn-download" id="download-moves">Export All Moves</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Email Alert Signup -->
+    <section class="signup-section">
+        <div class="container">
+            <h2>Get War Room Alerts</h2>
+            <form id="email-signup" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                <input type="email" name="email" placeholder="Enter your email" required>
+                <button type="submit">Subscribe to Alerts</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="war-room-footer">
+        <div class="container">
+            <p><a href="#methodology">Methodology</a> | <a href="#about">About</a> | <a href="https://github.com/YOUR_USERNAME/nigerian-banking-war-room">GitHub</a></p>
+            <p class="disclaimer">Data-driven competitive intelligence. All analysis based on publicly available information.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/charts.js"></script>
+</body>
+</html>

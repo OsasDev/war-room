@@ -1,0 +1,98 @@
+{
+  "last_updated": "2026-01-17T14:30:31.997Z",
+  "scoreboard": {
+    "banks": {
+      "total_market_share": 0,
+      "total_players": 10,
+      "average_innovation_velocity": 0,
+      "total_moves_30d": 0
+    },
+    "fintechs": {
+      "total_market_share": 0,
+      "total_players": 10,
+      "average_innovation_velocity": 0,
+      "total_moves_30d": 0
+    }
+  },
+  "migration_flows": {
+    "total_detected_30d": 0,
+    "largest_flow": {
+      "from": "firstbank",
+      "to": "opay",
+      "volume": "high"
+    },
+    "net_gainers": [
+      "kuda",
+      "opay"
+    ],
+    "net_losers": [
+      "zenith",
+      "firstbank"
+    ]
+  },
+  "innovation_velocity": {
+    "top_3_players": [],
+    "average_days_between_moves": 0,
+    "trend": "accelerating"
+  },
+  "response_times": {
+    "average_days_to_respond": 0,
+    "fastest_responders": [],
+    "slowest_responders": [],
+    "pending_responses": [
+      {
+        "player": "flutterwave",
+        "competitor_move": "Paystack receives microfinance bank license from CBN",
+        "days_since": 367,
+        "status": "no_response"
+      },
+      {
+        "player": "moniepoint",
+        "competitor_move": "Paystack receives microfinance bank license from CBN",
+        "days_since": 367,
+        "status": "no_response"
+      },
+      {
+        "player": "opay",
+        "competitor_move": "Paystack receives microfinance bank license from CBN",
+        "days_since": 367,
+        "status": "no_response"
+      },
+      {
+        "player": "kuda",
+        "competitor_move": "Paystack receives microfinance bank license from CBN",
+        "days_since": 367,
+        "status": "no_response"
+      },
+      {
+        "player": "kuda",
+        "competitor_move": "Wema Bank launches voice banking feature on ALAT app",
+        "days_since": 372,
+        "status": "no_response"
+      },
+      {
+        "player": "gtb",
+        "competitor_move": "Wema Bank launches voice banking feature on ALAT app",
+        "days_since": 372,
+        "status": "no_response"
+      },
+      {
+        "player": "opay",
+        "competitor_move": "Wema Bank launches voice banking feature on ALAT app",
+        "days_since": 372,
+        "status": "no_response"
+      }
+    ]
+  },
+  "desperation_index": {
+    "highest": [
+      "zenith",
+      "firstbank"
+    ],
+    "lowest": [
+      "kuda",
+      "opay"
+    ],
+    "methodology": "Based on market share decline + move frequency + competitive pressure"
+  }
+}

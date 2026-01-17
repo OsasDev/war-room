@@ -1,0 +1,537 @@
+/* Nigerian Banking War Room - Dashboard Styles */
+
+:root {
+    --color-bank: #9333ea;
+    --color-fintech: #06b6d4;
+    --color-offensive: #dc2626;
+    --color-defensive: #2563eb;
+    --color-bg-dark: #0f172a;
+    --color-bg-card: #1e293b;
+    --color-text-primary: #f1f5f9;
+    --color-text-secondary: #94a3b8;
+    --color-border: #334155;
+    --color-success: #10b981;
+    --color-warning: #f59e0b;
+    --color-danger: #ef4444;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: var(--color-bg-dark);
+    color: var(--color-text-primary);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header */
+.war-room-header {
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+    padding: 2rem 0;
+    border-bottom: 3px solid var(--color-border);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.war-room-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    text-align: center;
+}
+
+.subtitle {
+    text-align: center;
+    color: var(--color-text-secondary);
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+}
+
+.last-updated {
+    text-align: center;
+    color: var(--color-text-secondary);
+    font-size: 0.9rem;
+}
+
+/* Navigation */
+.main-nav {
+    background: var(--color-bg-card);
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--color-border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.main-nav .container {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.nav-btn {
+    padding: 0.5rem 1.5rem;
+    background: transparent;
+    border: 2px solid var(--color-border);
+    color: var(--color-text-primary);
+    cursor: pointer;
+    border-radius: 5px;
+    transition: all 0.3s;
+    font-size: 0.9rem;
+}
+
+.nav-btn:hover {
+    background: var(--color-border);
+    transform: translateY(-2px);
+}
+
+.nav-btn.active {
+    background: var(--color-bank);
+    border-color: var(--color-bank);
+}
+
+/* Sections */
+section {
+    margin: 3rem 0;
+    padding: 2rem;
+    background: var(--color-bg-card);
+    border-radius: 10px;
+    border: 1px solid var(--color-border);
+}
+
+section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    color: var(--color-text-primary);
+    border-bottom: 2px solid var(--color-border);
+    padding-bottom: 0.5rem;
+}
+
+/* Scoreboard */
+.scoreboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+.scoreboard-card {
+    background: var(--color-bg-dark);
+    padding: 1.5rem;
+    border-radius: 8px;
+    border: 2px solid var(--color-border);
+    text-align: center;
+}
+
+.scoreboard-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+    color: var(--color-text-secondary);
+}
+
+.stat-large {
+    font-size: 3rem;
+    font-weight: bold;
+    color: var(--color-success);
+    margin: 1rem 0;
+}
+
+.stat-label {
+    color: var(--color-text-secondary);
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.stat-small {
+    color: var(--color-text-secondary);
+    font-size: 0.85rem;
+}
+
+.chart-card {
+    grid-column: span 2;
+    min-height: 300px;
+}
+
+/* Moves Timeline */
+.moves-timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.move-item {
+    background: var(--color-bg-dark);
+    padding: 1.5rem;
+    border-radius: 8px;
+    border-left: 4px solid var(--color-bank);
+    transition: transform 0.2s;
+}
+
+.move-item:hover {
+    transform: translateX(5px);
+}
+
+.move-item.fintech {
+    border-left-color: var(--color-fintech);
+}
+
+.move-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    margin-bottom: 0.5rem;
+}
+
+.move-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--color-text-primary);
+}
+
+.move-date {
+    color: var(--color-text-secondary);
+    font-size: 0.85rem;
+}
+
+.move-meta {
+    display: flex;
+    gap: 1rem;
+    margin-top: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.move-badge {
+    padding: 0.25rem 0.75rem;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.badge-player {
+    background: var(--color-bank);
+    color: white;
+}
+
+.badge-type {
+    background: var(--color-border);
+    color: var(--color-text-primary);
+}
+
+.badge-significance {
+    background: var(--color-warning);
+    color: white;
+}
+
+/* Players Grid */
+.search-box {
+    margin-bottom: 1.5rem;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 0.75rem;
+    background: var(--color-bg-dark);
+    border: 2px solid var(--color-border);
+    border-radius: 5px;
+    color: var(--color-text-primary);
+    font-size: 1rem;
+}
+
+.players-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1rem;
+}
+
+.player-card {
+    background: var(--color-bg-dark);
+    padding: 1.5rem;
+    border-radius: 8px;
+    border: 2px solid var(--color-border);
+    cursor: pointer;
+    transition: all 0.3s;
+    text-align: center;
+}
+
+.player-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(147, 51, 234, 0.3);
+}
+
+.player-card.bank {
+    border-color: var(--color-bank);
+}
+
+.player-card.fintech {
+    border-color: var(--color-fintech);
+}
+
+.player-name {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.player-type {
+    font-size: 0.85rem;
+    color: var(--color-text-secondary);
+    margin-bottom: 0.5rem;
+}
+
+.player-status {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    margin-top: 0.5rem;
+}
+
+.status-offensive {
+    background: var(--color-offensive);
+    color: white;
+}
+
+.status-defensive {
+    background: var(--color-defensive);
+    color: white;
+}
+
+.status-aggressive {
+    background: var(--color-warning);
+    color: white;
+}
+
+/* Patterns */
+.patterns-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+.pattern-card {
+    background: var(--color-bg-dark);
+    padding: 1.5rem;
+    border-radius: 8px;
+    border: 2px solid var(--color-fintech);
+}
+
+.pattern-name {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: var(--color-fintech);
+}
+
+.pattern-description {
+    color: var(--color-text-secondary);
+    margin: 1rem 0;
+}
+
+.pattern-prediction {
+    background: var(--color-bg-card);
+    padding: 1rem;
+    border-radius: 5px;
+    margin-top: 1rem;
+    border-left: 3px solid var(--color-warning);
+}
+
+/* Response Timers */
+.response-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.response-item {
+    background: var(--color-bg-dark);
+    padding: 1rem;
+    border-radius: 8px;
+    border-left: 4px solid var(--color-warning);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.response-item.urgent {
+    border-left-color: var(--color-danger);
+}
+
+/* Charts */
+.velocity-container,
+.migration-container {
+    background: var(--color-bg-dark);
+    padding: 1.5rem;
+    border-radius: 8px;
+    min-height: 300px;
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    overflow: auto;
+}
+
+.modal-content {
+    background: var(--color-bg-card);
+    margin: 5% auto;
+    padding: 2rem;
+    border: 2px solid var(--color-border);
+    border-radius: 10px;
+    width: 90%;
+    max-width: 800px;
+    max-height: 80vh;
+    overflow-y: auto;
+}
+
+.close {
+    color: var(--color-text-secondary);
+    float: right;
+    font-size: 2rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close:hover {
+    color: var(--color-text-primary);
+}
+
+/* Download Section */
+.download-section {
+    background: var(--color-bg-card);
+    padding: 2rem;
+    text-align: center;
+}
+
+.download-buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 1rem;
+}
+
+.btn-download {
+    padding: 0.75rem 2rem;
+    background: var(--color-bank);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+.btn-download:hover {
+    background: var(--color-fintech);
+    transform: translateY(-2px);
+}
+
+/* Signup Section */
+.signup-section {
+    background: var(--color-bg-card);
+    padding: 2rem;
+    text-align: center;
+}
+
+#email-signup {
+    display: flex;
+    gap: 1rem;
+    max-width: 500px;
+    margin: 1rem auto;
+}
+
+#email-signup input {
+    flex: 1;
+    padding: 0.75rem;
+    background: var(--color-bg-dark);
+    border: 2px solid var(--color-border);
+    border-radius: 5px;
+    color: var(--color-text-primary);
+    font-size: 1rem;
+}
+
+#email-signup button {
+    padding: 0.75rem 2rem;
+    background: var(--color-success);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+/* Footer */
+.war-room-footer {
+    background: var(--color-bg-card);
+    padding: 2rem 0;
+    text-align: center;
+    border-top: 1px solid var(--color-border);
+    margin-top: 3rem;
+}
+
+.war-room-footer a {
+    color: var(--color-fintech);
+    text-decoration: none;
+}
+
+.war-room-footer a:hover {
+    text-decoration: underline;
+}
+
+.disclaimer {
+    color: var(--color-text-secondary);
+    font-size: 0.85rem;
+    margin-top: 1rem;
+}
+
+/* Loading */
+.loading {
+    text-align: center;
+    padding: 2rem;
+    color: var(--color-text-secondary);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .war-room-header h1 {
+        font-size: 1.8rem;
+    }
+    
+    .scoreboard-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .chart-card {
+        grid-column: span 1;
+    }
+    
+    .players-grid {
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    }
+    
+    .download-buttons {
+        flex-direction: column;
+    }
+    
+    #email-signup {
+        flex-direction: column;
+    }
+}

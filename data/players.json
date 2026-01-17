@@ -1,0 +1,364 @@
+{
+  "players": [
+    {
+      "id": "gtb",
+      "name": "GTBank",
+      "type": "traditional_bank",
+      "category": "Digital banking leader",
+      "description": "Guaranty Trust Bank - Leading digital banking innovation in Nigeria",
+      "founded": 1990,
+      "status": "active",
+      "strategic_posture": "offensive",
+      "market_position": "leader",
+      "social_media": {
+        "twitter": "@gtbank",
+        "linkedin": "guaranty-trust-bank"
+      },
+      "app_id": "com.gtbank.smartBank",
+      "blog_rss": "https://www.gtbank.com/blog/feed",
+      "competitive_threats": ["kuda", "opay", "paystack"]
+    },
+    {
+      "id": "access",
+      "name": "Access Bank",
+      "type": "traditional_bank",
+      "category": "Aggressive acquirer",
+      "description": "Access Bank - Known for aggressive acquisition strategy and scale",
+      "founded": 1989,
+      "status": "active",
+      "strategic_posture": "aggressive",
+      "market_position": "leader",
+      "social_media": {
+        "twitter": "@AccessBankPLC",
+        "linkedin": "access-bank-plc"
+      },
+      "app_id": "com.accessbank.mobile",
+      "blog_rss": "https://www.accessbankplc.com/news/feed",
+      "competitive_threats": ["moniepoint", "opay", "flutterwave"]
+    },
+    {
+      "id": "zenith",
+      "name": "Zenith Bank",
+      "type": "traditional_bank",
+      "category": "Conservative, slow digital adoption",
+      "description": "Zenith Bank - Conservative approach, strong profitability, slow digital transformation",
+      "founded": 1990,
+      "status": "active",
+      "strategic_posture": "defensive",
+      "market_position": "leader",
+      "social_media": {
+        "twitter": "@ZenithBank",
+        "linkedin": "zenith-bank-plc"
+      },
+      "app_id": "com.zenithbank.mobile",
+      "blog_rss": null,
+      "competitive_threats": ["kuda", "carbon", "fairmoney"]
+    },
+    {
+      "id": "firstbank",
+      "name": "First Bank of Nigeria",
+      "type": "traditional_bank",
+      "category": "Legacy institution",
+      "description": "First Bank - Nigeria's oldest bank, legacy institution with extensive branch network",
+      "founded": 1894,
+      "status": "active",
+      "strategic_posture": "defensive",
+      "market_position": "major",
+      "social_media": {
+        "twitter": "@FirstBankngr",
+        "linkedin": "first-bank-of-nigeria"
+      },
+      "app_id": "com.firstbank.firstmobile",
+      "blog_rss": null,
+      "competitive_threats": ["opay", "moniepoint", "palm"]
+    },
+    {
+      "id": "uba",
+      "name": "UBA",
+      "type": "traditional_bank",
+      "category": "Pan-African focus",
+      "description": "United Bank for Africa - Pan-African banking with strong international presence",
+      "founded": 1949,
+      "status": "active",
+      "strategic_posture": "offensive",
+      "market_position": "major",
+      "social_media": {
+        "twitter": "@UBAGroup",
+        "linkedin": "uba-group"
+      },
+      "app_id": "com.uba.mobile",
+      "blog_rss": null,
+      "competitive_threats": ["chipper", "flutterwave", "opay"]
+    },
+    {
+      "id": "wema",
+      "name": "Wema Bank",
+      "type": "traditional_bank",
+      "category": "Digital experiments",
+      "description": "Wema Bank - Digital-first bank with ALAT app and voice banking innovations",
+      "founded": 1945,
+      "status": "active",
+      "strategic_posture": "offensive",
+      "market_position": "mid-tier",
+      "social_media": {
+        "twitter": "@wemabank",
+        "linkedin": "wema-bank"
+      },
+      "app_id": "com.wemabank.alat",
+      "blog_rss": null,
+      "competitive_threats": ["kuda", "opay", "palm"]
+    },
+    {
+      "id": "sterling",
+      "name": "Sterling Bank",
+      "type": "traditional_bank",
+      "category": "Alternative banking",
+      "description": "Sterling Bank - Known for alternative banking approaches and innovation",
+      "founded": 1960,
+      "status": "active",
+      "strategic_posture": "offensive",
+      "market_position": "mid-tier",
+      "social_media": {
+        "twitter": "@Sterling_Bankng",
+        "linkedin": "sterling-bank"
+      },
+      "app_id": "com.sterlingbank.mobile",
+      "blog_rss": null,
+      "competitive_threats": ["kuda", "carbon", "fairmoney"]
+    },
+    {
+      "id": "stanbic",
+      "name": "Stanbic IBTC",
+      "type": "traditional_bank",
+      "category": "Premium segment",
+      "description": "Stanbic IBTC - Premium banking services, part of Standard Bank Group",
+      "founded": 1989,
+      "status": "active",
+      "strategic_posture": "defensive",
+      "market_position": "niche",
+      "social_media": {
+        "twitter": "@StanbicIBTC",
+        "linkedin": "stanbic-ibtc"
+      },
+      "app_id": "com.stanbicibtc.mobile",
+      "blog_rss": null,
+      "competitive_threats": ["kuda", "vbank", "carbon"]
+    },
+    {
+      "id": "union",
+      "name": "Union Bank",
+      "type": "traditional_bank",
+      "category": "Turnaround mode",
+      "description": "Union Bank - Under new ownership (Titan Trust), in turnaround phase",
+      "founded": 1917,
+      "status": "active",
+      "strategic_posture": "transition",
+      "market_position": "mid-tier",
+      "social_media": {
+        "twitter": "@UnionBankNG",
+        "linkedin": "union-bank-of-nigeria"
+      },
+      "app_id": "com.unionbank.mobile",
+      "blog_rss": null,
+      "competitive_threats": ["opay", "moniepoint", "kuda"]
+    },
+    {
+      "id": "polaris",
+      "name": "Polaris Bank",
+      "type": "traditional_bank",
+      "category": "Government-owned",
+      "description": "Polaris Bank - Government-owned bank, formerly Skye Bank",
+      "founded": 2018,
+      "status": "active",
+      "strategic_posture": "defensive",
+      "market_position": "mid-tier",
+      "social_media": {
+        "twitter": "@PolarisBankLtd",
+        "linkedin": "polaris-bank"
+      },
+      "app_id": "com.polarisbank.mobile",
+      "blog_rss": null,
+      "competitive_threats": ["opay", "moniepoint", "palm"]
+    },
+    {
+      "id": "paystack",
+      "name": "Paystack",
+      "type": "fintech",
+      "category": "Payment gateway",
+      "description": "Paystack - Leading payment gateway, recently acquired MFB license (Jan 2025)",
+      "founded": 2015,
+      "status": "active",
+      "strategic_posture": "offensive",
+      "market_position": "leader",
+      "social_media": {
+        "twitter": "@paystack",
+        "linkedin": "paystack"
+      },
+      "app_id": null,
+      "blog_rss": "https://paystack.com/blog/feed",
+      "competitive_threats": ["flutterwave", "moniepoint", "opay"]
+    },
+    {
+      "id": "flutterwave",
+      "name": "Flutterwave",
+      "type": "fintech",
+      "category": "Payment gateway, international",
+      "description": "Flutterwave - Pan-African payment infrastructure, strong international focus",
+      "founded": 2016,
+      "status": "active",
+      "strategic_posture": "offensive",
+      "market_position": "leader",
+      "social_media": {
+        "twitter": "@theflutterwave",
+        "linkedin": "flutterwave"
+      },
+      "app_id": null,
+      "blog_rss": "https://flutterwave.com/blog/feed",
+      "competitive_threats": ["paystack", "moniepoint", "chipper"]
+    },
+    {
+      "id": "opay",
+      "name": "OPay",
+      "type": "fintech",
+      "category": "Super app",
+      "description": "OPay - Super app with 500K+ agent network, backed by Opera",
+      "founded": 2018,
+      "status": "active",
+      "strategic_posture": "hyper_aggressive",
+      "market_position": "leader",
+      "social_media": {
+        "twitter": "@OPay_NG",
+        "linkedin": "opay-nigeria"
+      },
+      "app_id": "com.opay.cashier",
+      "blog_rss": null,
+      "competitive_threats": ["moniepoint", "palm", "paystack"]
+    },
+    {
+      "id": "moniepoint",
+      "name": "Moniepoint",
+      "type": "fintech",
+      "category": "POS/agent banking leader",
+      "description": "Moniepoint - Leading POS and agent banking network in Nigeria",
+      "founded": 2015,
+      "status": "active",
+      "strategic_posture": "aggressive",
+      "market_position": "leader",
+      "social_media": {
+        "twitter": "@moniepoint",
+        "linkedin": "moniepoint"
+      },
+      "app_id": "com.moniepoint.agent",
+      "blog_rss": null,
+      "competitive_threats": ["opay", "palm", "paystack"]
+    },
+    {
+      "id": "kuda",
+      "name": "Kuda",
+      "type": "fintech",
+      "category": "Digital-only bank",
+      "description": "Kuda - Digital-only bank with zero fees, targeting young professionals",
+      "founded": 2019,
+      "status": "active",
+      "strategic_posture": "aggressive",
+      "market_position": "major",
+      "social_media": {
+        "twitter": "@kudabank",
+        "linkedin": "kuda-bank"
+      },
+      "app_id": "com.kudabank.app",
+      "blog_rss": "https://kuda.com/blog/feed",
+      "competitive_threats": ["gtb", "wema", "opay"]
+    },
+    {
+      "id": "palm",
+      "name": "PalmPay",
+      "type": "fintech",
+      "category": "Digital wallet",
+      "description": "PalmPay - Digital wallet and payment platform with Chinese backing",
+      "founded": 2019,
+      "status": "active",
+      "strategic_posture": "aggressive",
+      "market_position": "major",
+      "social_media": {
+        "twitter": "@PalmPayNG",
+        "linkedin": "palmpay"
+      },
+      "app_id": "com.transsnet.palmpay",
+      "blog_rss": null,
+      "competitive_threats": ["opay", "moniepoint", "paystack"]
+    },
+    {
+      "id": "paga",
+      "name": "Paga",
+      "type": "fintech",
+      "category": "Mobile money",
+      "description": "Paga - Original fintech, mobile money pioneer in Nigeria",
+      "founded": 2009,
+      "status": "active",
+      "strategic_posture": "defensive",
+      "market_position": "major",
+      "social_media": {
+        "twitter": "@paga",
+        "linkedin": "paga"
+      },
+      "app_id": "com.paga.android",
+      "blog_rss": null,
+      "competitive_threats": ["opay", "moniepoint", "palm"]
+    },
+    {
+      "id": "carbon",
+      "name": "Carbon",
+      "type": "fintech",
+      "category": "Digital lending",
+      "description": "Carbon - Digital lending platform with credit scoring and quick loans",
+      "founded": 2016,
+      "status": "active",
+      "strategic_posture": "offensive",
+      "market_position": "major",
+      "social_media": {
+        "twitter": "@getcarbon",
+        "linkedin": "carbon-finance"
+      },
+      "app_id": "com.carbon.android",
+      "blog_rss": null,
+      "competitive_threats": ["fairmoney", "zenith", "sterling"]
+    },
+    {
+      "id": "fairmoney",
+      "name": "FairMoney",
+      "type": "fintech",
+      "category": "Micro-lending",
+      "description": "FairMoney - Micro-lending platform with mobile-first approach",
+      "founded": 2017,
+      "status": "active",
+      "strategic_posture": "aggressive",
+      "market_position": "major",
+      "social_media": {
+        "twitter": "@fairmoney_ng",
+        "linkedin": "fairmoney"
+      },
+      "app_id": "com.fairmoney.android",
+      "blog_rss": null,
+      "competitive_threats": ["carbon", "zenith", "sterling"]
+    },
+    {
+      "id": "chipper",
+      "name": "Chipper Cash",
+      "type": "fintech",
+      "category": "Cross-border payments",
+      "description": "Chipper Cash - Cross-border payment platform across Africa",
+      "founded": 2018,
+      "status": "active",
+      "strategic_posture": "offensive",
+      "market_position": "major",
+      "social_media": {
+        "twitter": "@ChipperCash",
+        "linkedin": "chipper-cash"
+      },
+      "app_id": "com.chippercash.android",
+      "blog_rss": null,
+      "competitive_threats": ["flutterwave", "uba", "opay"]
+    }
+  ]
+}

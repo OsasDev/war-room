@@ -1,0 +1,40 @@
+{
+  "name": "nigerian-banking-war-room",
+  "version": "1.0.0",
+  "description": "Competitive intelligence platform tracking Nigerian banking and fintech strategic moves",
+  "main": "index.js",
+  "scripts": {
+    "scrape": "node scripts/scrape-news.js && node scripts/scrape-social.js && node scripts/scrape-apps.js",
+    "classify": "node scripts/classify-launches.js",
+    "detect-patterns": "node scripts/detect-patterns.js",
+    "update-dashboard": "node scripts/update-dashboard.js",
+    "generate-digest": "node scripts/generate-digest.js",
+    "send-alerts": "node scripts/send-alerts.js",
+    "full-update": "npm run scrape && npm run classify && npm run detect-patterns && npm run update-dashboard && npm run generate-digest && npm run send-alerts"
+  },
+  "keywords": [
+    "competitive-intelligence",
+    "banking",
+    "fintech",
+    "nigeria",
+    "war-room"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "rss-parser": "^3.13.0",
+    "cheerio": "^1.0.0-rc.12",
+    "axios": "^1.6.2",
+    "google-play-scraper": "^10.1.0",
+    "jspdf": "^2.5.1",
+    "@huggingface/inference": "^2.6.4",
+    "dotenv": "^16.3.1",
+    "date-fns": "^2.30.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

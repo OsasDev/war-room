@@ -1,0 +1,29 @@
+{
+  "migrations": [
+    {
+      "id": "mig_001",
+      "date": "2025-01-12",
+      "from_player": "zenith",
+      "to_player": "kuda",
+      "volume_estimate": "medium",
+      "reason": "Zero fees and better mobile experience",
+      "evidence": "Social media mentions and app store reviews showing customer migration",
+      "confidence": 0.75,
+      "source": "app_reviews",
+      "status": "detected"
+    },
+    {
+      "id": "mig_002",
+      "date": "2025-01-08",
+      "from_player": "firstbank",
+      "to_player": "opay",
+      "volume_estimate": "high",
+      "reason": "Agent network convenience and lower transaction fees",
+      "evidence": "Customer testimonials and transaction volume data",
+      "confidence": 0.82,
+      "source": "social_media",
+      "status": "detected"
+    }
+  ],
+  "last_updated": "2025-01-15T06:00:00Z"
+}

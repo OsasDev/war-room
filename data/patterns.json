@@ -1,0 +1,18 @@
+{
+  "patterns": [
+    {
+      "id": "pattern_001",
+      "pattern_name": "The Banking License Rush",
+      "detected_date": "2025-01-15",
+      "players_involved": ["paystack", "moniepoint"],
+      "description": "Multiple fintech payment processors are acquiring microfinance bank licenses to expand into direct banking services, blurring the line between fintechs and traditional banks",
+      "significance": 8,
+      "prediction": "Within 30-90 days, we expect Flutterwave and possibly OPay to also apply for or receive banking licenses. Traditional banks will respond by accelerating their digital transformation initiatives.",
+      "confidence": 0.85,
+      "status": "active",
+      "first_move_date": "2024-12-01",
+      "escalation_trend": "increasing"
+    }
+  ],
+  "last_updated": "2025-01-15T06:00:00Z"
+}

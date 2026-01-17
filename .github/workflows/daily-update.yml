@@ -1,0 +1,82 @@
+name: Daily Intelligence Update
+
+on:
+  schedule:
+    # Runs daily at 6 AM UTC (7 AM WAT)
+    - cron: '0 6 * * *'
+  workflow_dispatch: # Allows manual trigger
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v3
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+      
+      - name: Setup Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: '18'
+          cache: 'npm'
+      
+      - name: Install dependencies
+        run: npm ci
+      
+      - name: Create .env file
+        run: |
+          echo "LLM_PROVIDER=${{ secrets.LLM_PROVIDER || 'huggingface' }}" >> .env
+          echo "HUGGINGFACE_API_KEY=${{ secrets.HUGGINGFACE_API_KEY }}" >> .env
+          echo "HUGGINGFACE_MODEL=${{ secrets.HUGGINGFACE_MODEL || 'mistralai/Mistral-7B-Instruct-v0.2' }}" >> .env
+          echo "OLLAMA_URL=${{ secrets.OLLAMA_URL || 'http://localhost:11434' }}" >> .env
+          echo "OLLAMA_MODEL=${{ secrets.OLLAMA_MODEL || 'llama3' }}" >> .env
+          echo "FORMSPREE_ENDPOINT=${{ secrets.FORMSPREE_ENDPOINT }}" >> .env
+          echo "ADMIN_EMAIL=${{ secrets.ADMIN_EMAIL }}" >> .env
+          echo "ALERT_THRESHOLD_SIGNIFICANCE=${{ secrets.ALERT_THRESHOLD_SIGNIFICANCE || '7' }}" >> .env
+          echo "ALERT_THRESHOLD_CONFIDENCE=${{ secrets.ALERT_THRESHOLD_CONFIDENCE || '0.85' }}" >> .env
+      
+      - name: Scrape news sources
+        run: npm run scrape || echo "Scraping completed with warnings"
+        continue-on-error: true
+      
+      - name: Classify launches with LLM
+        run: npm run classify || echo "Classification completed with warnings"
+        continue-on-error: true
+      
+      - name: Detect patterns
+        run: npm run detect-patterns || echo "Pattern detection completed with warnings"
+        continue-on-error: true
+      
+      - name: Update dashboard
+        run: npm run update-dashboard
+      
+      - name: Generate daily digest
+        run: npm run generate-digest || echo "Digest generation completed with warnings"
+        continue-on-error: true
+      
+      - name: Send alerts
+        run: npm run send-alerts || echo "Alert sending completed with warnings"
+        continue-on-error: true
+      
+      - name: Commit and push changes
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add data/ public/api/
+          git diff --staged --quiet || git commit -m "🤖 Automated daily update - $(date +'%Y-%m-%d %H:%M:%S UTC')"
+          git push
+        continue-on-error: true
+      
+      - name: Notify on failure
+        if: failure()
+        uses: actions/github-script@v6
+        with:
+          script: |
+            github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title: '⚠️ Daily update workflow failed',
+              body: 'The daily intelligence update workflow failed. Please check the logs.'
+            })

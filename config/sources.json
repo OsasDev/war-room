@@ -1,0 +1,142 @@
+{
+  "rss_feeds": [
+    {
+      "name": "TechPoint",
+      "url": "https://techpoint.africa/feed/",
+      "type": "news",
+      "focus": ["fintech", "banking", "startups"]
+    },
+    {
+      "name": "TechNext",
+      "url": "https://technext.ng/feed/",
+      "type": "news",
+      "focus": ["fintech", "banking", "technology"]
+    },
+    {
+      "name": "Nairametrics",
+      "url": "https://nairametrics.com/feed/",
+      "type": "news",
+      "focus": ["banking", "finance", "economy"]
+    },
+    {
+      "name": "BusinessDay",
+      "url": "https://businessday.ng/feed/",
+      "type": "news",
+      "focus": ["banking", "finance", "business"]
+    },
+    {
+      "name": "TechCabal",
+      "url": "https://techcabal.com/feed/",
+      "type": "news",
+      "focus": ["fintech", "startups", "technology"]
+    },
+    {
+      "name": "The Guardian Nigeria",
+      "url": "https://guardian.ng/business-services/feed/",
+      "type": "news",
+      "focus": ["banking", "finance", "business"]
+    },
+    {
+      "name": "Punch Business",
+      "url": "https://punchng.com/business/feed/",
+      "type": "news",
+      "focus": ["banking", "finance", "economy"]
+    }
+  ],
+  "regulatory_sources": [
+    {
+      "name": "CBN Circulars",
+      "url": "https://www.cbn.gov.ng/out/2024/circulars.asp",
+      "type": "regulatory",
+      "scrape_method": "html"
+    }
+  ],
+  "twitter_searches": [
+    {
+      "player_id": "gtb",
+      "queries": ["GTBank", "Guaranty Trust Bank", "@gtbank"]
+    },
+    {
+      "player_id": "access",
+      "queries": ["Access Bank", "@AccessBankPLC"]
+    },
+    {
+      "player_id": "zenith",
+      "queries": ["Zenith Bank", "@ZenithBank"]
+    },
+    {
+      "player_id": "firstbank",
+      "queries": ["First Bank", "FirstBank", "@FirstBankngr"]
+    },
+    {
+      "player_id": "uba",
+      "queries": ["UBA", "United Bank for Africa", "@UBAGroup"]
+    },
+    {
+      "player_id": "wema",
+      "queries": ["Wema Bank", "ALAT", "@wemabank"]
+    },
+    {
+      "player_id": "sterling",
+      "queries": ["Sterling Bank", "@Sterling_Bankng"]
+    },
+    {
+      "player_id": "stanbic",
+      "queries": ["Stanbic IBTC", "@StanbicIBTC"]
+    },
+    {
+      "player_id": "union",
+      "queries": ["Union Bank", "@UnionBankNG"]
+    },
+    {
+      "player_id": "polaris",
+      "queries": ["Polaris Bank", "@PolarisBankLtd"]
+    },
+    {
+      "player_id": "paystack",
+      "queries": ["Paystack", "@paystack"]
+    },
+    {
+      "player_id": "flutterwave",
+      "queries": ["Flutterwave", "@theflutterwave"]
+    },
+    {
+      "player_id": "opay",
+      "queries": ["OPay", "@OPay_NG"]
+    },
+    {
+      "player_id": "moniepoint",
+      "queries": ["Moniepoint", "@moniepoint"]
+    },
+    {
+      "player_id": "kuda",
+      "queries": ["Kuda", "Kuda Bank", "@kudabank"]
+    },
+    {
+      "player_id": "palm",
+      "queries": ["PalmPay", "@PalmPayNG"]
+    },
+    {
+      "player_id": "paga",
+      "queries": ["Paga", "@paga"]
+    },
+    {
+      "player_id": "carbon",
+      "queries": ["Carbon", "@getcarbon"]
+    },
+    {
+      "player_id": "fairmoney",
+      "queries": ["FairMoney", "@fairmoney_ng"]
+    },
+    {
+      "player_id": "chipper",
+      "queries": ["Chipper Cash", "@ChipperCash"]
+    }
+  ],
+  "app_stores": {
+    "google_play": {
+      "base_url": "https://play.google.com/store/apps",
+      "search_method": "api"
+    }
+  }
+}

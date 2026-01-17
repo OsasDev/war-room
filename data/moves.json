@@ -1,0 +1,51 @@
+{
+  "moves": [
+    {
+      "id": "move_001",
+      "date": "2025-01-15",
+      "title": "Paystack receives microfinance bank license from CBN",
+      "player": "paystack",
+      "move_type": "license",
+      "significance": 9,
+      "summary": "Paystack was granted a microfinance bank license by the Central Bank of Nigeria, enabling them to offer banking services directly to customers",
+      "competitive_impact": [
+        "flutterwave",
+        "moniepoint",
+        "opay",
+        "kuda"
+      ],
+      "evidence": "Paystack has been granted a microfinance bank license by the Central Bank of Nigeria, marking a significant expansion of its financial services capabilities",
+      "confidence": 0.95,
+      "status": "approved",
+      "source": "https://techpoint.africa/2025/01/15/paystack-mfb-license/",
+      "source_type": "news",
+      "auto_approved": true,
+      "reviewed_by": "system",
+      "reviewed_at": "2025-01-15T06:00:00Z"
+    },
+    {
+      "id": "move_002",
+      "date": "2025-01-10",
+      "title": "Wema Bank launches voice banking feature on ALAT app",
+      "player": "wema",
+      "move_type": "feature_launch",
+      "significance": 7,
+      "summary": "Wema Bank introduced voice banking capabilities to its ALAT digital banking app, allowing customers to perform transactions via voice commands",
+      "competitive_impact": [
+        "kuda",
+        "gtb",
+        "opay"
+      ],
+      "evidence": "Wema Bank has launched voice banking on ALAT, enabling customers to check balances, transfer funds, and pay bills using voice commands",
+      "confidence": 0.88,
+      "status": "approved",
+      "source": "https://technext.ng/2025/01/10/wema-voice-banking/",
+      "source_type": "news",
+      "auto_approved": true,
+      "reviewed_by": "system",
+      "reviewed_at": "2025-01-10T06:00:00Z"
+    }
+  ],
+  "pending_review": [],
+  "last_updated": "2026-01-17T14:29:50.127Z"
+}

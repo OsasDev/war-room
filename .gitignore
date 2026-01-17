@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment variables
+.env
+.env.local
+
+# Raw scraped data (optional - can commit if needed)
+data/raw/*.json
+!data/raw/.gitkeep
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Build outputs
+dist/
+build/
+*.pdf
+*.csv
+
+# Temporary files
+tmp/
+temp/
+*.tmp

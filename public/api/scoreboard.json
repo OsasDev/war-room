@@ -1,0 +1,177 @@
+{
+  "last_updated": "2026-01-17T14:30:31.997Z",
+  "banks": {
+    "total_market_share": 0,
+    "total_players": 10,
+    "average_innovation_velocity": 0,
+    "total_moves_30d": 0
+  },
+  "fintechs": {
+    "total_market_share": 0,
+    "total_players": 10,
+    "average_innovation_velocity": 0,
+    "total_moves_30d": 0
+  },
+  "players": [
+    {
+      "id": "gtb",
+      "name": "GTBank",
+      "type": "traditional_bank",
+      "market_share": 0,
+      "innovation_velocity": 999,
+      "moves_30d": 0
+    },
+    {
+      "id": "access",
+      "name": "Access Bank",
+      "type": "traditional_bank",
+      "market_share": 0,
+      "innovation_velocity": 999,
+      "moves_30d": 0
+    },
+    {
+      "id": "zenith",
+      "name": "Zenith Bank",
+      "type": "traditional_bank",
+      "market_share": 0,
+      "innovation_velocity": 999,
+      "moves_30d": 0
+    },
+    {
+      "id": "firstbank",
+      "name": "First Bank of Nigeria",
+      "type": "traditional_bank",
+      "market_share": 0,
+      "innovation_velocity": 999,
+      "moves_30d": 0
+    },
+    {
+      "id": "uba",
+      "name": "UBA",
+      "type": "traditional_bank",
+      "market_share": 0,
+      "innovation_velocity": 999,
+      "moves_30d": 0
+    },
+    {
+      "id": "wema",
+      "name": "Wema Bank",
+      "type": "traditional_bank",
+      "market_share": 0,
+      "innovation_velocity": 999,
+      "moves_30d": 0
+    },
+    {
+      "id": "sterling",
+      "name": "Sterling Bank",
+      "type": "traditional_bank",
+      "market_share": 0,
+      "innovation_velocity": 999,
+      "moves_30d": 0
+    },
+    {
+      "id": "stanbic",
+      "name": "Stanbic IBTC",
+      "type": "traditional_bank",
+      "market_share": 0,
+      "innovation_velocity": 999,
+      "moves_30d": 0
+    },
+    {
+      "id": "union",
+      "name": "Union Bank",
+      "type": "traditional_bank",
+      "market_share": 0,
+      "innovation_velocity": 999,
+      "moves_30d": 0
+    },
+    {
+      "id": "polaris",
+      "name": "Polaris Bank",
+      "type": "traditional_bank",
+      "market_share": 0,
+      "innovation_velocity": 999,
+      "moves_30d": 0
+    },
+    {
+      "id": "paystack",
+      "name": "Paystack",
+      "type": "fintech",
+      "market_share": 0,
+      "innovation_velocity": 999,
+      "moves_30d": 0
+    },
+    {
+      "id": "flutterwave",
+      "name": "Flutterwave",
+      "type": "fintech",
+      "market_share": 0,
+      "innovation_velocity": 999,
+      "moves_30d": 0
+    },
+    {
+      "id": "opay",
+      "name": "OPay",
+      "type": "fintech",
+      "market_share": 0,
+      "innovation_velocity": 999,
+      "moves_30d": 0
+    },
+    {
+      "id": "moniepoint",
+      "name": "Moniepoint",
+      "type": "fintech",
+      "market_share": 0,
+      "innovation_velocity": 999,
+      "moves_30d": 0
+    },
+    {
+      "id": "kuda",
+      "name": "Kuda",
+      "type": "fintech",
+      "market_share": 0,
+      "innovation_velocity": 999,
+      "moves_30d": 0
+    },
+    {
+      "id": "palm",
+      "name": "PalmPay",
+      "type": "fintech",
+      "market_share": 0,
+      "innovation_velocity": 999,
+      "moves_30d": 0
+    },
+    {
+      "id": "paga",
+      "name": "Paga",
+      "type": "fintech",
+      "market_share": 0,
+      "innovation_velocity": 999,
+      "moves_30d": 0
+    },
+    {
+      "id": "carbon",
+      "name": "Carbon",
+      "type": "fintech",
+      "market_share": 0,
+      "innovation_velocity": 999,
+      "moves_30d": 0
+    },
+    {
+      "id": "fairmoney",
+      "name": "FairMoney",
+      "type": "fintech",
+      "market_share": 0,
+      "innovation_velocity": 999,
+      "moves_30d": 0
+    },
+    {
+      "id": "chipper",
+      "name": "Chipper Cash",
+      "type": "fintech",
+      "market_share": 0,
+      "innovation_velocity": 999,
+      "moves_30d": 0
+    }
+  ]
+}
